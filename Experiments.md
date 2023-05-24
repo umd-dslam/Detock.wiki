@@ -79,6 +79,16 @@ In each region:
 
 In the following instructions, we assume that the output directory is `~/data/detock`. You can change it to any directory you want.
 
+## Observability
+
+Throughout these experiments, you can look at the logs of the nodes with the following command:
+
+```bash
+python3 tools/admin.py logs /tmp/baseline.conf -rp <region-id> <partition-id> -f
+```
+
+with `<region-id>` and `<partition-id>` indicating the region and partition of the node you want to look at. To look at the logs of the clients, add `--client` to that command.
+
 ## Microbenchmark
 
 ### Throughput
